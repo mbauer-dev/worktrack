@@ -1,0 +1,2 @@
+INSERT INTO arbeitseintrag (geraet_id, benutzer_id, durchgefuehrt_am, arbeitsschritte, ergebnis, notiz, arbeitsdauer_minuten)
+VALUES (2, 1, CURRENT_TIMESTAMP, 'SSD getauscht und Funktionstest durchgeführt', 'ERFOLGREICH', 'Gerät funktioniert wieder einwandfrei', 45);
